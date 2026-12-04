@@ -1,0 +1,9 @@
+{
+  "name": "erp-taller",
+  "private": true,
+  "scripts": {
+    "build": "npm ci --include=dev --prefix frontend && npm run build --prefix frontend && npm ci --include=dev --prefix backend && npm run generar --prefix backend",
+    "start": "npm start --prefix backend"
+  },
+  "engines": { "node": "22.x" }
+}

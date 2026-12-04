@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "dev": "node --env-file=.env --watch src/app.js",
-    "start": "node src/app.js"
+    "start": "node src/app.js",
+    "generar": "prisma generate"
   },
   "keywords": [],
   "author": "",
